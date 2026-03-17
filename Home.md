@@ -11,6 +11,7 @@ Reference:
 Gideon S Bradburd, Graham M Coop, Peter L Ralph, Inferring Continuous and Discrete Population Genetic Structure Across Space, Genetics, Volume 210, Issue 1, 1 September 2018, Pages 33–52, https://doi.org/10.1534/genetics.118.301333
 
 # Context
+This project focuses on installing and validating conStruct for use in analyzing a new population genomic dataset. The software will first be tested using datasets from a previous study (Black Bears and Poplars) to ensure correct installation and functionality. Once validated, conStruct will be applied to the new dataset that will be provided. Clear documentation of the installation process and usage will be created to ensure the workflow is reproducible and can be reliably used by future users.
 
 # Goals
 * Successfully install and configure conStruct and all dependencies
