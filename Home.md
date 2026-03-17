@@ -6,6 +6,7 @@ The conStruct framework was developed to address this limitation by modeling gen
 The goal of this project is to develop a reproducible and user-friendly workflow for installing and running conStruct on genomic datasets. The workflow will first be validated using known example datasets (Black Bears and Poplars) and then applied to an additional provided dataset The final deliverable will be a clear, step-by-step guide that enables users to install conStruct, run analyses, and interpret results independently, ensuring that future researchers can reliably apply this method without extensive troubleshooting.
 
 Reference:
+
 Gideon S Bradburd, Graham M Coop, Peter L Ralph, Inferring Continuous and Discrete Population Genetic Structure Across Space, Genetics, Volume 210, Issue 1, 1 September 2018, Pages 33–52, https://doi.org/10.1534/genetics.118.301333
 
 # Context
