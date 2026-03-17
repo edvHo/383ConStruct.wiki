@@ -8,7 +8,7 @@
 * Apply workflow to dataset provided by Dr. Grillo
 * Create a clear, reproducible tutorial of the use installation and use of conStruct for future users
 
-## Non-Goals
+### Non-Goals
 * Do not need to create dataset. Datasets will be provided
 
 # Proposed Solution
