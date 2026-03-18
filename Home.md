@@ -97,6 +97,9 @@ This project focuses on installing and validating conStruct for use in analyzing
   * Usage instructions  
   * Reproducible workflow documentation  
 
+# Workflow
+![5F4BAA62-5896-4282-9871-28726AFAB909_1_201_a](https://github.com/user-attachments/assets/f9a5505c-e853-4545-b7bb-474072aa93e9)
+
 # Milestones
 | Week | Ethan | Matt | Shawn |
 |------|----------|----------|----------|
