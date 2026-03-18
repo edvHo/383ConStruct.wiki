@@ -28,21 +28,21 @@ This project focuses on installing and validating conStruct for use in analyzing
 1. Install conStruct and dependencies in R
 * Dependencies
   * Direct dependencies
-   * Rcpp
-   * methods
+    * Rcpp
+    * methods
   * Imported Packages
-   * rstan
-   * rstantools
-   * caroline
-   * gtools
-   * foreach
-   * parallel
-   * doParallel
+    * rstan
+    * rstantools
+    * caroline
+    * gtools
+    * foreach
+    * parallel
+    * doParallel
   * Linked Libraries
-   * StandHeaders
-   * BH
-   * RcppEigen
-   * RcppParallel
+    * StandHeaders
+    * BH
+    * RcppEigen
+    * RcppParallel
 2. Download Poplars and Black Bears datasets used in previous study
 3. Run conStruct on sample datasets
 4. Validate results
