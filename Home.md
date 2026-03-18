@@ -104,9 +104,9 @@ This project focuses on installing and validating conStruct for use in analyzing
 | Week | Ethan | Matt | Shawn |
 |------|----------|----------|----------|
 | Week 10 (Design Doc Due) | Milestones + Github Wiki Creation + Proposed Solution| Milestones + Presentation Slides | Milestones + Flowchart + Proposed Solution |
-| Week 11 (Repo Check #1) |  |  |  |
-| Week 12 (Progress Presentation) |  |  |  |
-| Week 13 (Repo Check #2) |  |  |  |
-| Week 14 (Rough Draft Due) |  |  |  |
-| Week 15 (Repo Check #3, Final Presentation) |  |  |  |
-| Finals Week (Final Code, Final Application) |  |  |  |
+| Week 11 (Repo Check #1) | Install + Setup required materials | Install + Setup required materials | Install + Setup required materials |
+| Week 12 (Progress Presentation) | Presentation | Presentation | Presentation |
+| Week 13 (Repo Check #2) | Preprocess + Format data | Run data in R | Preprocess + Format data |
+| Week 14 (Rough Draft Due) | Create Figures | Compare Models | Compare Models |
+| Week 15 (Repo Check #3, Final Presentation) | Final presentation | Final presentation | Final presentation |
+| Finals Week (Final Code, Final Application) | Finish Documentation | Finish Documentation | Finish Documentation |
