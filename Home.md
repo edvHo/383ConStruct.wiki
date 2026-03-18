@@ -97,3 +97,12 @@ This project focuses on installing and validating conStruct for use in analyzing
   * Reproducible workflow documentation  
 
 # Milestones
+| Week | Ethan | Matt | Shawn |
+|------|----------|----------|----------|
+| Week 10 (Design Doc Due) |  |  |  |
+| Week 11 (Repo Check #1) |  |  |  |
+| Week 12 (Progress Presentation) |  |  |  |
+| Week 13 (Repo Check #2) |  |  |  |
+| Week 14 (Rough Draft Due) |  |  |  |
+| Week 15 (Repo Check #3, Final Presentation) |  |  |  |
+| Finals Week (Final Code, Final Application) |  |  |  |
