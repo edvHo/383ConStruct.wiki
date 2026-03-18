@@ -43,11 +43,57 @@ This project focuses on installing and validating conStruct for use in analyzing
     * BH
     * RcppEigen
     * RcppParallel
-2. Download Poplars and Black Bears datasets used in previous study
-3. Run conStruct on sample datasets
-4. Validate results
-5. Prepare new dataset
-6. Run conStruct on new dataset
-7. Create documentation
+
+2. Download Poplars and Black Bears datasets used in previous study  
+* Inputs  
+  * Bear dataset (genotype data, coordinates, processed `.Robj`)  
+  * Poplar dataset (genotype data, metadata, processed `.Robj`)  
+* Outputs  
+  * Organized dataset directories  
+  * Ready-to-use input files for conStruct  
+
+3. Run conStruct on sample datasets  
+* Inputs  
+  * SNP genotype or allele frequency data  
+  * Geographic coordinates  
+  * Model parameters (K, iterations)  
+* Outputs  
+  * `.conStruct.results.Robj` files  
+  * Model outputs and admixture estimates  
+
+4. Validate results  
+* Inputs  
+  * Sample dataset results  
+  * Cross-validation scripts and outputs  
+* Outputs  
+  * Cross-validation statistics  
+  * Confirmation of correct pipeline behavior  
+
+5. Prepare new dataset  
+* Inputs  
+  * Raw genomic dataset  
+  * Geographic coordinates  
+* Outputs  
+  * Formatted dataset (`.Robj`)  
+  * Allele frequency matrix  
+  * Coordinate file  
+
+6. Run conStruct on new dataset  
+* Inputs  
+  * Formatted dataset  
+  * Model parameters (K, iterations)  
+* Outputs  
+  * Final model results  
+  * Cross-validation results  
+  * Visualization-ready outputs  
+
+7. Create documentation  
+* Inputs  
+  * Pipeline steps and commands  
+  * Notes from testing and troubleshooting  
+* Outputs  
+  * Step-by-step installation guide  
+  * Usage instructions  
+  * Reproducible workflow documentation  
 
 # Milestones
