@@ -1,3 +1,5 @@
+
+***
 # Overview
 A major challenge in population genetics is distinguishing between continuous genetic variation across geographic space and discrete population structure. Many commonly used clustering methods assume that populations exist as clearly defined groups, but this assumption often fails in natural systems where genetic similarity changes gradually with distance due to processes such as isolation by distance. As a result, these methods can incorrectly identify artificial clusters and overestimate population structure, leading to misleading biological interpretations.
 
@@ -24,7 +26,8 @@ This project focuses on installing and validating conStruct for use in analyzing
 
 # Proposed Solution
 1. Install conStruct and dependencies in R
- * Dependencies
+** Dependencies
+
 2. Download Poplars and Black Bears datasets used in previous study
 3. Run conStruct on sample datasets
 4. Validate results
