@@ -99,7 +99,7 @@ This project focuses on installing and validating conStruct for use in analyzing
 # Milestones
 | Week | Ethan | Matt | Shawn |
 |------|----------|----------|----------|
-| Week 10 (Design Doc Due) |  |  | Milestones + Flowchart |
+| Week 10 (Design Doc Due) | Github Wiki Creation | Presentation Slides | Milestones + Flowchart |
 | Week 11 (Repo Check #1) |  |  |  |
 | Week 12 (Progress Presentation) |  |  |  |
 | Week 13 (Repo Check #2) |  |  |  |
