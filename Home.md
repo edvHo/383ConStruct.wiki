@@ -23,5 +23,12 @@ This project focuses on installing and validating conStruct for use in analyzing
 * Do not need to create dataset. Datasets will be provided
 
 # Proposed Solution
+1. Install conStruct and dependencies in R
+2. Download Poplars and Black Bears datasets used in previous study
+3. Run conStruct on sample datasets
+4. Validate results
+5. Prepare new dataset
+6. Run conStruct on new dataset
+7. Create documentation
 
 # Milestones
