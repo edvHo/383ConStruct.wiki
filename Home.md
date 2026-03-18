@@ -39,7 +39,7 @@ This project focuses on installing and validating conStruct for use in analyzing
     * parallel
     * doParallel
   * Linked Libraries
-    * StandHeaders
+    * StanHeaders
     * BH
     * RcppEigen
     * RcppParallel
