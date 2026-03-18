@@ -70,16 +70,16 @@ This project focuses on installing and validating conStruct for use in analyzing
   * Cross-validation statistics  
   * Confirmation of correct pipeline behavior  
 
-5. Prepare new dataset  
-* Inputs  
+5. Retrieve new dataset from Dr. Grillo and pre-process/format the data
+* Inputs
   * Raw genomic dataset  
   * Geographic coordinates  
-* Outputs  
+* Outputs
   * Formatted dataset (`.Robj`)  
   * Allele frequency matrix  
   * Coordinate file  
 
-6. Run conStruct on new dataset  
+6. Run conStruct on new dataset (create figures and compare models)
 * Inputs  
   * Formatted dataset  
   * Model parameters (K, iterations)  
@@ -100,7 +100,7 @@ This project focuses on installing and validating conStruct for use in analyzing
 # Milestones
 | Week | Ethan | Matt | Shawn |
 |------|----------|----------|----------|
-| Week 10 (Design Doc Due) | Github Wiki Creation | Presentation Slides | Milestones + Flowchart |
+| Week 10 (Design Doc Due) | Github Wiki Creation + Proposed Solution| Presentation Slides | Milestones + Flowchart + Proposed Solution |
 | Week 11 (Repo Check #1) |  |  |  |
 | Week 12 (Progress Presentation) |  |  |  |
 | Week 13 (Repo Check #2) |  |  |  |
