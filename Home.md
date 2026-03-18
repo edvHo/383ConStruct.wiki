@@ -45,6 +45,7 @@ This project focuses on installing and validating conStruct for use in analyzing
     * RcppParallel
 
 2. Download Poplars and Black Bears datasets used in previous study  
+* Dataset can be accessed here: https://datadryad.org/dataset/doi:10.5061/dryad.5qj7h09 
 * Inputs  
   * Bear dataset (genotype data, coordinates, processed `.Robj`)  
   * Poplar dataset (genotype data, metadata, processed `.Robj`)  
